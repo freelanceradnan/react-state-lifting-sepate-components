@@ -1,0 +1,14 @@
+.student-form-title{
+  font-size:2rem;
+  font-family:tahoma;
+  text-transform: uppercase;
+  text-align: center;
+}
+.all-students-section{
+  display: flex;
+  justify-content: space-between;
+  
+}
+.all-students-section >*{
+  border:1px solid black;
+}
